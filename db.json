@@ -1,0 +1,23 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "João",
+      "email": "joao@email.com",
+      "senha": "2João5"
+    },
+    {
+      "id": "2",
+      "nome": "Maria",
+      "email": "maria@email.com",
+      "senha": "Maria30"
+    },
+    {
+      "id": "lvn2heoJzOg",
+      "nome": "João André Lima Costa",
+      "email": "joao.a.costa15@aluno.senai.br",
+      "senha": "1234567890"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
