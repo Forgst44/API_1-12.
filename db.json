@@ -17,6 +17,36 @@
       "nome": "João André Lima Costa",
       "email": "joao.a.costa15@aluno.senai.br",
       "senha": "1234567890"
+    },
+    {
+      "id": "bmx6VgnGrK8",
+      "nome": "Carlinhos Maia",
+      "email": "maia34@gmail.com",
+      "senha": "67guloso"
+    },
+    {
+      "id": "6LLF4uJENkA",
+      "nome": "João André Lima Costa",
+      "email": "joao.a.costa15@gmail.com",
+      "senha": "12345678"
+    },
+    {
+      "id": "TX9QmT_6gPk",
+      "nome": "João André Lima Costa",
+      "email": "joao.a.costa15@aluno.senai.br",
+      "senha": "12345678"
+    },
+    {
+      "id": "3ybhhCfxaiU",
+      "nome": "João André Lima Costa",
+      "email": "joao.a.costa15@aluno.senai.br",
+      "senha": "123456789"
+    },
+    {
+      "id": "JDi5Vms5v7k",
+      "nome": "João André Lima Costa",
+      "email": "joao.a.costa15@aluno.senai.br",
+      "senha": "123456789"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
